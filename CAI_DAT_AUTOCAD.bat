@@ -1,6 +1,6 @@
 @echo off
 chcp 65001 >nul
-title CAI DAT TU DONG ELECTRIC TOOLS PRO - AUTOCAD
+title CAI DAT TU DONG ELECTRIC TOOLS PRO FOR AUTOCAD - NGOCBACH@GMAIL.COM
 set "BAT_SELF=%~f0"
 set "BAT_DIR=%~dp0"
 powershell -NoProfile -ExecutionPolicy Bypass -Command "$l = Get-Content -LiteralPath $env:BAT_SELF -Encoding UTF8; $i = [Array]::IndexOf($l, ('#__PS_' + 'BEGIN__')); & ([scriptblock]::Create(($l[($i+1)..($l.Count-1)] -join [Environment]::NewLine)))"
