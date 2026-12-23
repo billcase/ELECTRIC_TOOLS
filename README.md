@@ -15,7 +15,6 @@
      icon\                    <- icon PNG (tu tao / tu giai nen neu thieu)
      lisp\                    <- electric.lsp, dtray.lsp, support_tray.lsp, H000097..99, LXX ...
      ELECTRIC\                <- cac block .dwg
-     menu\                    <- (tuy chon) co the dat cuix/mnu o day
 
 1. CAI DAT
 ------------------------------------------------------------------------
