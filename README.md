@@ -11,10 +11,12 @@
      startup_electric_autocad.lsp    <- file khoi dong cho autocad
 	 startup_electric_ZWcad.lsp      <- file khoi dong cho zwcad
 	 electric_tools.lsp              <- file load cac lenh chinh cua tools
+	 GO_BO_KHOI_AUTOCAD.lsp          <- go bo tu dong cho autocad
+	 GO_BO_KHOI_ZWCAD.lsp            <- go bo tu dong cho zwcad
      ELECTRIC_TOOLS.cuix             <- menu + toolbar (co san icon ben trong)
      CAI_DAT_AUTOCAD.bat             <- cai dat tu dong cho autocad
 	 CAI_DAT_ZWCAD.bat               <- cai dat tu dong cho zwcad
-     GO_CAI_DAT.lsp                  <- go bo TOOLS khoi autocad va zwcad
+     GO_CAI_DAT.bat                  <- go bo TOOLS khoi autocad va zwcad
 	 PackageContents.xml             <- file chuẩn cho autocad
      icon\                           <- icon PNG (tu tao / tu giai nen neu thieu)
      lisp\                           <- electric.lsp, dtray.lsp, support_tray.lsp, H000097..99, LXX ...
