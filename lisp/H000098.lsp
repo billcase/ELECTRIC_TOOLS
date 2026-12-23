@@ -1,9 +1,7 @@
 ;;; ==========================================================================
 ;;; H000098.LSP - CHB : TU DONG CHEN HOP CHIA TAI CAC NUT CUA MANG ONG DIEN
-;;; Ban toi uu: sweep-line + bounding box (tim giao diem), sap xep-gom nhom theo
-;;; khoa toa do (tim nut), cache block, khoi phuc bien he thong khi loi/ESC.
-;;; Sua: ong noi tiep CUNG PHUONG (cung size) duoc gop thanh 1 tuyen -> KHONG chen hop
-;;;      tai cac nut noi; chi chen hop 2T giua tuyen khi TONG chieu dai tuyen >= 15 m.
+;;; Email: ngocbach@gmail.com
+;;; Tel: 0985600078
 ;;; ==========================================================================
 (vl-load-com)
 (if (not *chb-dir*) (setq *chb-dir* (strcat e_env_var "ELECTRIC\\")))   ; thu muc chua E-HOPCHIA*.dwg
