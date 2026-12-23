@@ -2,7 +2,7 @@
          BO LISP DIEN & THANG MANG CAP - ELECTRIC TOOLS PRO
          BAN DANH CHO: AutoCAD/ZWCAD (2013 - 2026+)
          File khoi dong duy nhat: startup_electric.lsp
-	 Tel/ Email: 0985600078/ Ngocbach@gmail.com
+	     Tel/ Email: 0985600078/ Ngocbach@gmail.com
 ------------------------------------------------------------------------
 0. CAU TRUC THU MUC
 ------------------------------------------------------------------------
