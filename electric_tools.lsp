@@ -74,7 +74,7 @@
       (list 'defun sym '( / fn old res)
         (list 'if
           (list 'setq 'fn
-            (list 'vl-some 'findfile (list 'quote exts)))
+            (list 'vl-some (list 'quote 'findfile) (list 'quote exts)))
           (list 'progn
             (list 'setq 'old (list 'vl-symbol-value (list 'quote sym)))
             (list 'set (list 'quote sym) nil)
