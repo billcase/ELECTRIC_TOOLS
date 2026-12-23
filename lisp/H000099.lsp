@@ -1,7 +1,7 @@
 ;;; ==========================================================================
 ;;; H000099.LSP - FM / FMR : NOI ONG (FILLET) ;  TKDIEN : THONG KE ONG & HOP CHIA
-;;; Ban toi uu: khoi phuc bien he thong ca khi ESC, bo conversion VLA khong can,
-;;; tinh dao ham 1 lan, tao bang voi RegenerateTableSuppressed + dinh dang theo loai hang.
+;;; Email: ngocbach@gmail.com
+;;; Tel: 0985600078
 ;;; ==========================================================================
 (vl-load-com)
 
