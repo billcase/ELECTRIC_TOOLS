@@ -8,14 +8,19 @@
 ------------------------------------------------------------------------
   ```
   ELECTRIC_TOOLS\
-     startup_electric.lsp     <- file khoi dong
-     ELECTRIC_TOOLS.cuix      <- menu + toolbar (co san icon ben trong)
-     ELECTRIC_TOOLS.mnu       <- menu du phong
-     CAI_DAT_NHANH.bat        <- cai dat tu dong
-     GO_BO_KHOI_CAD.lsp       <- go bo
-     icon\                    <- icon PNG (tu tao / tu giai nen neu thieu)
-     lisp\                    <- electric.lsp, dtray.lsp, support_tray.lsp, H000097..99, LXX ...
-     ELECTRIC\                <- cac block .dwg
+     startup_electric_autocad.lsp    <- file khoi dong cho autocad
+	 startup_electric_ZWcad.lsp      <- file khoi dong cho zwcad
+	 electric_tools.lsp              <- file load cac lenh chinh cua tools
+     ELECTRIC_TOOLS.cuix     		 <- menu + toolbar (co san icon ben trong)
+     CAI_DAT_AUTOCAD.bat             <- cai dat tu dong cho autocad
+	 CAI_DAT_ZWCAD.bat        		 <- cai dat tu dong cho zwcad
+     GO_CAI_DAT.lsp       		     <- go bo TOOLS khoi autocad va zwcad
+	 PackageContents.xml             <- file chuẩn cho autocad
+     icon\                   		 <- icon PNG (tu tao / tu giai nen neu thieu)
+     lisp\                  		 <- electric.lsp, dtray.lsp, support_tray.lsp, H000097..99, LXX ...
+     ELECTRIC\                		 <- cac block .dwg
+------------------------------------------------------------------------
+*. INNO_ELECTRIC_TOOLS              <- Cấu hình đóng gói thành bộ cài bằng inno setup.
 
 1. CAI DAT
 ------------------------------------------------------------------------
