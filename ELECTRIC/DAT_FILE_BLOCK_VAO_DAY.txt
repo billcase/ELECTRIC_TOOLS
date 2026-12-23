@@ -1,0 +1,31 @@
+=== DAT CAC FILE BLOCK .DWG CUA BAN VAO THU MUC NAY (ELECTRIC) ===
+
+Neu ban da co san thu muc ELECTRIC o bo Lisp khac (vi du C:\HVAC23\ELECTRIC\),
+ban co the:
+  - Copy toan bo file .dwg vao thu muc ELECTRIC nay, HOAC
+  - Sau khi cai dat vao CAD, go lenh ELEC_SETPATH (hoac chon trong Menu ELECTRIC)
+    de tro truc tiep toi thu muc ELECTRIC co san tren may.
+
+Danh sach cac file .dwg ma bo Lisp su dung:
+
+1. Thang mang cap (dtray.lsp - lenh T4, T4E, T4M, T4S):
+   - laddertemp.dwg, traytemp.dwg, trunkingtemp.dwg
+   - ladder_elbow90.dwg, ladder_elbow45.dwg, ladder_tee.dwg, ladder_cross.dwg,
+     ladder_reducer.dwg, ladder_elbowup.dwg, ladder_elbowdown.dwg
+   - cabletray_elbow90.dwg, cabletray_elbow45.dwg, cabletray_tee.dwg, cabletray_cross.dwg,
+     cabletray_reducer.dwg, cabletray_elbowup.dwg, cabletray_elbowdown.dwg
+   - trunk_elbow90.dwg, trunk_elbow45.dwg, trunk_tee.dwg, trunk_cross.dwg,
+     trunk_reducer.dwg, trunk_elbowup.dwg, trunk_elbowdown.dwg
+
+2. Gia do thang mang cap (support_tray.lsp - lenh T4P):
+   - support_elec_temp.dwg
+
+3. Hop chia, de am, phu kien & thiet bi dien (electric.lsp & H000098.lsp - lenh T1, T2, T3, CHB):
+   - E-HOPCHIA20-1.dwg, E-HOPCHIA20-2T.dwg, E-HOPCHIA20-2V.dwg, E-HOPCHIA20-3.dwg, E-HOPCHIA20-4.dwg
+   - E-HOPCHIA25-1.dwg, E-HOPCHIA25-2T.dwg, E-HOPCHIA25-2V.dwg, E-HOPCHIA25-3.dwg, E-HOPCHIA25-4.dwg
+   - E-HOPCHIA80x80.dwg, E-HOPCHIA110x110.dwg, E-HOPCHIA160x160.dwg,
+     E-HOPCHIA185x185.dwg, E-HOPCHIA235x235.dwg
+   - E-DEAM.dwg, E-DEAMTUONG.dwg, E-KHOPNOIREN.dwg, E-MATCAT.dwg, E-DEAMDOI.dwg
+   - E-OCAMDATA.dwg, E-OCAMTEL.dwg, E-OCAMTVDATA.dwg, E-OCAMTELDATATV.dwg,
+     E-OCAMDIENDOI.dwg, E-OCAMDIENDON.dwg, E-OCAMTV.dwg,
+     E-CONGTACDON.dwg, E-CONGTACDOI.dwg
