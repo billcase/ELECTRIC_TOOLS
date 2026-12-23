@@ -1,6 +1,8 @@
 ;=============================================================================
 ; ELECTRIC_TOOLS.LSP - FILE CHAY CHUNG SIEU NHE CHO AUTOCAD & ZWCAD
-; Chi dung bien e_env_var (khong dung env_var). Thu muc Block mac dinh: <goc>\ELECTRIC\
+; Thu muc Block mac dinh: <goc>\ELECTRIC\
+; Email: ngocbach@gmail.com
+; Tel: 0985600078
 ;=============================================================================
 (vl-load-com)
 
@@ -64,8 +66,8 @@
 ;; --- 3. LAZY-LOAD LENH CON & FILE SETUP MENU ---
 (defun bill:elec-lazy-load (file cmds / cmd sym exts)
   (setq exts (if *bill_elec_is_zw*
-               (list (strcat file ".zelx") (strcat file ".vls") (strcat file ".lsp") file)
-               (list (strcat file ".fas")  (strcat file ".vlx") (strcat file ".lsp") file)))
+               (list (strcat file ".lsp") (strcat file ".zelx") (strcat file ".vls") file)
+               (list (strcat file ".lsp")  (strcat file ".fas") (strcat file ".vlx") file)))
   (foreach cmd cmds
     (setq sym (read (strcase (strcat "C:" cmd))))
     (eval
@@ -97,8 +99,8 @@
   (setq base (strcat e_env_var (if *bill_elec_is_zw* "startup_electric_zwcad" "startup_electric_autocad"))
         fn   (vl-some 'findfile
                (if *bill_elec_is_zw*
-                 (list (strcat base ".zelx") (strcat base ".vls") (strcat base ".lsp"))
-                 (list (strcat base ".fas")  (strcat base ".vlx") (strcat base ".lsp")))))
+                 (list (strcat base ".lsp") (strcat base ".zelx") (strcat base ".vls"))
+                 (list (strcat base ".lsp")  (strcat base ".fas") (strcat base ".vlx")))))
   (if fn
     (progn
       (setq *bill_elec_skip_auto_init* skip_auto
