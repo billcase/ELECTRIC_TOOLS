@@ -34,8 +34,8 @@
      + Them ELECTRIC_TOOLS\... vao Trusted Path
      + Tao thu muc icon\ va giai nen icon tu cuix neu thieu
      + Kiem tra menu: neu may chua co menu ELECTRIC_TOOLS thi tu nap:
-          (a) ELECTRIC_TOOLS.cuix  ->  (b) ELECTRIC_TOOLS.mnu
-          ->  (c) tu dung Menu [ELECTRIC] + Toolbar [ELECTRIC TOOLS] bang ActiveX
+          (a) ELECTRIC_TOOLS.cuix
+          ->  (b) tu dung Menu [ELECTRIC] + Toolbar [ELECTRIC TOOLS] bang ActiveX
      + Dang ky Lazy-Load toan bo lenh
 
   Luu y: neu menu chua hien ngay, go ELEC_RELOAD hoac khoi dong lai CAD 1 lan
