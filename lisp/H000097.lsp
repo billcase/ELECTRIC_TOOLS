@@ -1,7 +1,7 @@
 ;;; ==========================================================================
 ;;; H000097.LSP - EE : GAN DU LIEU ONG DIEN (1 NET) CHO LINE / LWPOLYLINE
-;;; Ban toi uu: sua truc tiep doi tuong (entmod) - khong ve lai, khong doi UCS,
-;;; khong goi command; chon nhieu doi tuong 1 lan.
+;;; Email: ngocbach@gmail.com
+;;; Tel: 0985600078
 ;;; ==========================================================================
 (vl-load-com)
 
