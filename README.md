@@ -1,4 +1,5 @@
 # ELECTRIC_TOOLS
+  ```
          BO LISP DIEN & THANG MANG CAP - ELECTRIC TOOLS PRO
          BAN DANH CHO: AutoCAD/ZWCAD (2013 - 2026+)
          File khoi dong duy nhat: startup_electric.lsp
@@ -6,7 +7,6 @@
 ------------------------------------------------------------------------
 0. CAU TRUC THU MUC
 ------------------------------------------------------------------------
-  ```
   ELECTRIC_TOOLS\
      startup_electric_autocad.lsp    <- file khoi dong cho autocad
 	 startup_electric_ZWcad.lsp      <- file khoi dong cho zwcad
