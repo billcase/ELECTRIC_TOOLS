@@ -43,12 +43,32 @@
   Luu y: neu menu chua hien ngay, go ELEC_RELOAD hoac khoi dong lai CAD 1 lan
   (Support Path moi chi co hieu luc day du o phien lam viec ke tiep).
 
-2. DANH SACH LENH TAT
+2. DANH SACH LENH TAT TRONG ELECTRIC TOOLS PRO
 ------------------------------------------------------------------------
-  [THANG MANG CAP]   T4, T4E, T4M, T4S, T4P, T4X, T4Z, T4TK
-  [ONG DIEN & DEN]   EE, FM, FMR, CHB, TKDIEN, LXX
-  [BLOCK DIEN NHANH] T1, T2, T3
-  [QUAN LY GOI]      ELEC_HELP, ELEC_SETPATH, ELEC_STARTUP, ELEC_RELOAD, ELEC_UNLOAD
+Toàn bộ lệnh được tích hợp sẵn trên Menu Bar [ELECTRIC], Toolbar và Ribbon (AutoCAD)
+I. Nhóm Thang Máng Cáp & Giá Đỡ (dtray.lsp, support_tray.lsp)
+T4    : Vẽ thang / máng / trunking tự động (tự sinh cút 45/90, tê, chữ thập, côn thu)
+T4E   : Chỉnh sửa tổng hợp phụ kiện & máng (Move / Size / Rotate / Flip)
+T4M   : Di chuyển nhanh phụ kiện hoặc tuyến máng (tự động co giãn máng nối)
+T4S   : Đổi kích thước nhanh máng / phụ kiện (tự động cập nhật phụ kiện 2 đầu)
+T4P   : Rải giá đỡ thang máng cáp tự động theo khoảng cách & đầu mút
+T4X   : Xem data thang máng cáp
+T4Z   : Thay đổi data thang máng cáp (thay đổi cao độ)
+T4TK  : Tính khối lượng thang máng và phụ kiện
+II. Nhóm Ống Điện 1 Nét, Hộp Chia & Đèn (H000097 – H000099, LXX)
+EE    : Vẽ hoặc gán dữ liệu XDATA ống điện 1 nét (D16 / D20 / D25 / D32 / D40...)
+FM    : Nối 2 đường ống điện vuông góc (R=0), tự bắc cầu nếu 2 ống song song
+FMR   : Nối 2 đường ống điện bo tròn góc theo bán kính R
+CHB   : Tự động chèn hộp chia tại các nút giao & chia đoạn tuyến dài >= 15 m
+TKDIEN: Thống kê khối lượng ống luồn dây & hộp chia ra bảng AutoCAD Table
+LXX   : Tự động rải đèn chiếu sáng
+III. Nhóm Chèn Block Điện Nhanh (electric.lsp)
+T1    : Chèn hộp chia D20/D25, hộp chia lớn 80–235, đế âm, khớp nối ren, mặt cắt
+T2    : Chèn phụ kiện thang / máng / trunking đơn lẻ
+T3    : Chèn ổ cắm điện / mạng / TV / thoại, công tắc đơn & đôi
+IV. Nhóm Lệnh Quản Lý Bộ Công Cụ
+ELEC_HELP    : Mở hộp thoại xem nhanh bảng lệnh tắt & kiểm tra số lượng Block .dwg
+ELEC_STARTUP : Đăng ký lại chế độ tự khởi động siêu nhẹ (electric_tools.lsp)
 
 3. GO BO
 ------------------------------------------------------------------------
