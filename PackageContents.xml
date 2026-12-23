@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0"
+                    AutodeskProduct="AutoCAD"
+                    Name="ELECTRIC_TOOLS"
+                    Description="Bo cong cu AutoLISP Dien &amp; Thang Mang Cap (T4, T4P, EE, FM, FMR, CHB, TKDIEN, T1-T3, LXX)"
+                    AppVersion="1.2.0"
+                    Author="Bill MEP Tools"
+                    ProductCode="{E4C7A8B1-52F9-4D8E-9A12-7B8C9D0E1F2A}"
+                    UpgradeCode="{B2D4F6A8-1357-49AB-8CDE-0123456789AB}">
+  <CompanyDetails Name="Bill MEP Tools" />
+  <RuntimeRequirements OS="Win32|Win64" Platform="AutoCAD*" SeriesMin="R18.0" SupportPath="./;./icon" />
+  <Components Description="ELECTRIC TOOLS CUIX &amp; AutoLISP Startup">
+    <RuntimeRequirements OS="Win32|Win64" Platform="AutoCAD*" SeriesMin="R18.0" />
+    <ComponentEntry AppName="ELECTRIC_TOOLS_CUIX"
+                    Version="1.2.0"
+                    ModuleName="./ELECTRIC_TOOLS.cuix" />
+    <ComponentEntry AppName="ELECTRIC_TOOLS_Startup"
+                    Version="1.2.0"
+                    ModuleName="./startup_electric_autocad.lsp"
+                    LoadOnAutoCADStartup="True"
+                    PerDocument="True"
+                    AppType="AutoLisp" />
+  </Components>
+</ApplicationPackage>
