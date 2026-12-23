@@ -23,7 +23,7 @@
      ELECTRIC\                       <- cac block .dwg
 ------------------------------------------------------------------------
 *. INNO_ELECTRIC_TOOLS\              <- Cấu hình đóng gói thành bộ cài bằng inno setup.
-     SOURCE                          <- chép mã nguồn vào đây (tất cả file nằm trong thư mục ELECTRIC_TOOLS\)
+     SOURCE                           <- chép mã nguồn vào đây (tất cả file nằm trong thư mục ELECTRIC_TOOLS\)
 
 1. CAI DAT
 ------------------------------------------------------------------------
