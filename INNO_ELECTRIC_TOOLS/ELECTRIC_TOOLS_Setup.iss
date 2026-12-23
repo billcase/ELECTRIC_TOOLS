@@ -11,7 +11,7 @@
 #define MyAppName      "ELECTRIC TOOLS PRO"
 #define MyAppVersion   "1.2.0"
 #define MyAppPublisher "Bill MEP Tools"
-#define SourceDir      "D:\INNO_ELECTRIC_TOOLS\ELECTRIC_TOOLS"
+#define SourceDir      "D:\INNO_ELECTRIC_TOOLS\SOURCE"
 
 [Setup]
 AppId={{E4C7A8B1-52F9-4D8E-9A12-7B8C9D0E1F2A}
