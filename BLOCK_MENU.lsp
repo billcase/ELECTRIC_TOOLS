@@ -10,7 +10,7 @@
 
 ;; --- CAU HINH THU MUC MAC DINH ---
 (if (null *bmenu:default-dir*)
-  (setq *bmenu:default-dir* "D:\\ELECTRIC_TOOLS-main\\INNO_ELECTRIC_TOOLS\\SOURCE\\ELECTRIC")
+  (setq *bmenu:default-dir* "C:\\ELECTRIC_TOOLS\\ELECTRIC")
 )
 
 ;; --- BIEN LUU TRANG THAI TRONG PHIEN LAM VIEC ---
