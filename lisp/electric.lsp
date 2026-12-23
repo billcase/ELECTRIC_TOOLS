@@ -1,5 +1,7 @@
 ;============================================================================
 ; * INSERT BLOCK ELECTRIC - AUTOCAD & ZWCAD FULL COMPATIBLE
+; Email: ngocbach@gmail.com
+; Tel: 0985600078
 ;============================================================================
 
 ;; Đường dẫn chứa thư mục Block
