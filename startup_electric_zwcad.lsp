@@ -1,4 +1,6 @@
 ;=============================================================================
+; Email: ngocbach@gmail.com
+; Tel: 0985600078
 ; STARTUP_ELECTRIC_ZWCAD.LSP - CAI DAT MENU & SUPPORT PATH (ZWCAD)
 ; Chi lam nhiem vu cai dat ban dau / sua loi giao dien:
 ;   - Them Support Path (ELECTRIC_TOOLS, icon, menu) & Trusted Path
