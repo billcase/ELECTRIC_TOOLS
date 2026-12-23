@@ -2,7 +2,8 @@
 
 ;; =========================================================================
 ;; T4P - RẢI GIÁ ĐỠ THANG MÁNG CÁP TỰ ĐỘNG (ZWCAD / AUTOCAD)
-;; Block mẫu: support_elec_temp.dwg (nằm cùng thư mục thang máng)
+;; Email: ngocbach@gmail.com
+;; Tel: 0985600078
 ;; =========================================================================
 
 ;; --- 1. BIẾN TOÀN CỤC LƯU THIẾT LẬP ---
