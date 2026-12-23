@@ -46,7 +46,9 @@
 2. DANH SACH LENH TAT TRONG ELECTRIC TOOLS PRO
 ------------------------------------------------------------------------
 Toàn bộ lệnh được tích hợp sẵn trên Menu Bar [ELECTRIC], Toolbar và Ribbon (AutoCAD)
+
 I. Nhóm Thang Máng Cáp & Giá Đỡ (dtray.lsp, support_tray.lsp)
+
 T4    : Vẽ thang / máng / trunking tự động (tự sinh cút 45/90, tê, chữ thập, côn thu)
 T4E   : Chỉnh sửa tổng hợp phụ kiện & máng (Move / Size / Rotate / Flip)
 T4M   : Di chuyển nhanh phụ kiện hoặc tuyến máng (tự động co giãn máng nối)
