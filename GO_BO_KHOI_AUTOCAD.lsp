@@ -1,5 +1,7 @@
 ;;; ==========================================================================
 ;;; GO_BO_KHOI_AUTOCAD.LSP - KEO THA VAO AUTOCAD DE GO BO SACH ELECTRIC TOOLS
+;;; Email: ngocbach@gmail.com
+;;; Tel: 0985600078
 ;;; ==========================================================================
 (vl-load-com)
 
