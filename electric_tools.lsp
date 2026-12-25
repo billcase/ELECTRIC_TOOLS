@@ -120,7 +120,7 @@
   (bill:elec-lazy-load (strcat e_env_var "lisp/H000098")      '("CHB"))
   (bill:elec-lazy-load (strcat e_env_var "lisp/H000099")      '("FM" "FMR" "TKDIEN"))
   (bill:elec-lazy-load (strcat e_env_var "lisp/LXX")          '("LXX"))
-  ;; Stub nhe cho lenh quan ly Menu/Path (chi goi file startup_electric_* khi bam)
+  ;; (chi goi file startup_electric_* khi bam)
   (if (not (boundp 'bill:elec-load-menu))
     (foreach cmd '("ELEC_RELOAD" "ELEC_UNLOAD" "ELEC_STARTUP" "ELEC_SETUP")
       (setq sym (read (strcat "C:" cmd)))
